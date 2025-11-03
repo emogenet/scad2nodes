@@ -88,7 +88,13 @@ mod = obj.modifiers.new("GeometryNodes", 'NODES')
 # create new geometry node group with no input node and one output node
 # ---------------------------------------------------------------------
 group = bpy.data.node_groups.new("Geometry Nodes", 'GeometryNodeTree')
-group.outputs.new('NodeSocketGeometry', "Geometry")
+
+group.interface.new_socket(
+    name="Geometry",
+    in_out='OUTPUT',                 # 'INPUT' or 'OUTPUT'
+    socket_type='NodeSocketGeometry'
+)
+
 output_node = group.nodes.new('NodeGroupOutput')
 output_node.is_active_output = True
 output_node.select = False
