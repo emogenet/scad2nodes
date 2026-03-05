@@ -1,6 +1,6 @@
-#!/usr/bin/env -S /home/mgix/b/build_linux/bin/blender --python
-#!/usr/bin/env -S /home/mgix/b/build_linux/bin/blender --factory-startup --python
-#!/usr/bin/env -S /home/mgix/b/build_linux/bin/blender -b --factory-startup --python
+#!/usr/bin/env -S /home/dan/opt/blender-4.3.0-linux-x64/blender --python
+#!/usr/bin/env -S /home/dan/opt/blender-4.3.0-linux-x64/blender --factory-startup --python
+#!/usr/bin/env -S /home/dan/opt/blender-4.3.0-linux-x64/blender -b --factory-startup --python
 
 # things we need
 # --------------
